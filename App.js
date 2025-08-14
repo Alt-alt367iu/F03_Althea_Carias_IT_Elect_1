@@ -1,20 +1,17 @@
-import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, Text, View } from 'react-native';
 
-export default function App() {
+
+
+import React from 'react';
+import CounterApp from './CounterApp';
+import ColorChangerApp from './ColorChangerApp';
+
+const App = () => {
   return (
-    <View style={styles.container}>
-      <Text>AltheaCarias Hahhahahaha</Text>
-      <StatusBar style="auto" />
-    </View>
-  );
-}
+    <>
+      <CounterApp />
+        { <ColorChangerApp />}
+        </>
+    );
+};
 
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: '#fff',
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-});
+export default App;
