@@ -1,8 +1,29 @@
-import { registerRootComponent } from 'expo';
+import React, { useState } from 'react';
+import { View, Button, StyleSheet } from 'react-native';
 
-import App from './App';
+const ColorChangerApp = () => {
+  const [bgColor, setBgColor] = useState('white');
+  
+  return (
+  <View style={[styles.container, { backgroundColor: bgColor}]}>
+    <View style={styles.buttonGroup}>
+      <Button title="White" onPress={() => setBgColor('white')}/>
+      <Button title="Lightblue" onPress={() => setBgColor('lightblue')}/>
+      <Button title="Lightgreen" onPress={() => setBgColor('lightgreen')}/>
+    </View>
+  </View>
+    );
+};
 
-// registerRootComponent calls AppRegistry.registerComponent('main', () => App);
-// It also ensures that whether you load the app in Expo Go or in a native build,
-// the environment is set up appropriately
-registerRootComponent(App);
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    justifyContent: 'center',
+    alignItems: 'center',
+  },
+  buttonGroup: {
+    gap: 10
+  },
+});
+
+export default ColorChangerApp;

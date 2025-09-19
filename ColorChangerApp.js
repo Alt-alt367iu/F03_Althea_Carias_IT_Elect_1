@@ -7,9 +7,9 @@ const ColorChangerApp = () => {
   return (
   <View style={[styles.container, { backgroundColor: bgColor}]}>
     <View style={styles.buttonGroup}>
-      <Button title="Aqua" onPress={() => setBgColor('white')}/>
-      <Button title="Pink" onPress={() => setBgColor('pink')}/>
-      <Button title="Black" onPress={() => setBgColor('black')}/>
+      <Button title="White" onPress={() => setBgColor('white')}/>
+      <Button title="Lightblue" onPress={() => setBgColor('lightblue')}/>
+      <Button title="Lightgreen" onPress={() => setBgColor('lightgreen')}/>
     </View>
   </View>
     );
