@@ -1,14 +1,12 @@
-import React from 'react';
-import CounterApp from './Activityty5/CounterApp';
-import ColorChangerApp from './Activityty5/ColorChangerApp';
-
-const App = () => {
+import React from "react";
+import ChatScreen from "./MidAct/ChatScreen";
+import CommentSection from "./MidAct/CommentSection";
+import CommentSection from "./MidAct/ChatBubble";
+export default function App() {
   return (
     <>
-      <CounterApp />
-        { <ColorChangerApp />}
-        </>
-    );
-};
-
-export default App;
+      <ChatScreen />
+      <CommentSection />
+    </>
+  );
+}
